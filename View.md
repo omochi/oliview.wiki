@@ -8,8 +8,6 @@ set_layout_functionが最優先。これがあると他の処理は呼ばれな�
 次にLayoutController。
 次にオーバーライド用のLayoutメソッド。
 
-レイアウト中は親子操作は禁止。
-
 # Draw
 
 Drawをオーバーライドして描画の実装をする。
